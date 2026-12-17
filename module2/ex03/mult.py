@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 print("Enter the first number:")
-first = int(input())
+first = float(input())
 print("Enter the second number:")
-second = int(input())
+second = float(input())
 result = first * second
 print(first, "x", second, "=", result)
 if result > 0:
